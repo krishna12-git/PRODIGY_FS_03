@@ -6,7 +6,7 @@ safe demonstration checkout.
 
 ## Live Website
 
-https://apnamart-local-store.krishyadav7856.chatgpt.site
+https://apnamart-local-store.vercel.app
 
 ## Features
 
